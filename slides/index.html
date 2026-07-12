@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>財富傳承規劃 · 簡報</title>
+<style>
+:root{--brand:#0a5b8c;--brand2:#12a3a3;--accent:#c9a227;--ink:#eef4fa;--muted:#a9bccb;--bg:#0c1a26;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.16)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow:hidden}
+.deck{height:100vh;width:100vw;position:relative}
+.slide{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:6vh 9vw;animation:fade .4s ease}
+.slide.active{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.kicker{letter-spacing:.35em;color:var(--accent);font-size:1rem;margin:0 0 14px;font-weight:700}
+h1{font-size:clamp(2rem,6vw,4rem);margin:0;font-weight:800;line-height:1.1}
+h2{font-size:clamp(1.5rem,4vw,2.6rem);margin:0 0 24px;font-weight:800}
+h2 .n{background:var(--accent);color:#0c1a26;border-radius:12px;padding:2px 16px;margin-right:14px}
+p.big{font-size:clamp(1.1rem,2.4vw,1.6rem);color:var(--muted);max-width:900px}
+.cover{background:radial-gradient(1200px 600px at 20% 0%,rgba(18,163,163,.35),transparent),linear-gradient(135deg,#0a5b8c33,transparent)}
+.grid{display:grid;gap:18px;margin-top:10px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 8px;font-size:1.35rem;color:var(--brand2)}
+.card p{margin:0;color:var(--muted);font-size:1.05rem}
+table{width:100%;border-collapse:collapse;font-size:1.3rem}
+td,th{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--accent)}
+.hl{color:var(--accent);font-weight:800}
+.mn{font-size:clamp(1.3rem,3vw,2.2rem);font-weight:800;color:var(--accent);letter-spacing:.06em;line-height:1.6}
+ul{font-size:1.4rem;line-height:1.9;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:1.1rem;font-weight:700}
+.progress{position:fixed;bottom:0;left:0;height:5px;background:linear-gradient(90deg,var(--brand2),var(--accent));transition:width .3s;z-index:9}
+.ctrl{position:fixed;bottom:16px;right:20px;display:flex;gap:8px;z-index:9}
+.ctrl button{background:var(--card);border:1px solid var(--line);color:var(--ink);width:44px;height:44px;border-radius:50%;font-size:1.2rem;cursor:pointer}
+.pageno{position:fixed;bottom:22px;left:24px;color:var(--muted);font-size:.95rem;z-index:9}
+.note{color:var(--muted);font-size:.95rem;margin-top:20px}
+.warn h2 .n{background:#b3541e;color:#fff}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <section class="slide active cover">
+    <p class="kicker">教 育 訓 練</p>
+    <h1>財富傳承規劃</h1>
+    <p class="big">用「稅、分配、現金」三個關卡，把家人的未來先想清楚。</p>
+    <div class="chips"><span class="chip">稅制基準 2026（民國115年）</span><span class="chip">台灣</span><span class="chip">合規優先</span></div>
+  </section>
+
+  <section class="slide">
+    <h2><span class="n">1</span>為什麼要談傳承</h2>
+    <div class="grid g3">
+      <div class="card"><h3>稅務風險</h3><p>遺產稅、贈與稅，資產越大稅越重。</p></div>
+      <div class="card"><h3>分配風險</h3><p>沒遺囑易生糾紛，有遺囑受特留分限制。</p></div>
+      <div class="card"><h3>流動性風險</h3><p>資產多是房、股，現金不夠繳稅。</p></div>
+    </div>
+    <p class="note">三個目標：合法節稅 · 照意願分配 · 預留稅源與流動性。</p>
+  </section>
+
+  <section class="slide">
+    <h2><span class="n">2</span>遺產稅（2026）</h2>
+    <table>
+      <tr><th>遺產淨額</th><th>稅率</th></tr>
+      <tr><td>5,621 萬以下</td><td class="hl">10%</td></tr>
+      <tr><td>5,621 萬 ~ 1億1,242萬</td><td class="hl">15%</td></tr>
+      <tr><td>超過 1億1,242萬</td><td class="hl">20%</td></tr>
+    </table>
+    <p class="note">免稅額 <span class="hl">1,333 萬</span>｜扣除：配偶 553 萬、子女每人 56 萬、父母每人 138 萬、喪葬 138 萬。</p>
+  </section>
+
+  <section class="slide">
+    <h2><span class="n">3</span>贈與稅：時間就是節稅</h2>
+    <div class="grid g3">
+      <div class="card"><h3>分年贈與</h3><p>每年 244 萬額度。</p></div>
+      <div class="card"><h3>跨年度</h3><p>12/31＋1/1 兩年一次到位。</p></div>
+      <div class="card"><h3>婚嫁贈與</h3><p>父母各再加 100 萬。</p></div>
+    </div>
+    <p class="big" style="margin-top:24px">綜合規劃最高約 <span class="hl">2,352 萬元</span> 零贈與稅移轉。</p>
+  </section>
+
+  <section class="slide">
+    <h2><span class="n">4</span>繼承法律與遺囑</h2>
+    <div class="grid g2">
+      <div class="card"><h3>繼承順位</h3><p>①子女 ②父母 ③兄弟姊妹 ④祖父母（配偶當然繼承）</p></div>
+      <div class="card"><h3>特留分（現行）</h3><p>子女／父母／配偶：應繼分 1/2；兄弟姊妹／祖父母：1/3。</p></div>
+    </div>
+    <p class="note">遺囑讓您照意思分，特留分是法律底線 — 兩者一起設計。</p>
+  </section>
+
+  <section class="slide">
+    <h2><span class="n">5</span>六大傳承工具</h2>
+    <div class="chips">
+      <span class="chip">保險 = 稅源</span><span class="chip">贈與 = 減量</span><span class="chip">遺囑 = 分配</span>
+      <span class="chip">信託 = 管理</span><span class="chip">控股公司 = 股權</span><span class="chip">家族辦公室 = 治理</span>
+    </div>
+    <p class="big" style="margin-top:26px">組合公式：<span class="hl">保險＋贈與＋遺囑＋信託／控股</span></p>
+  </section>
+
+  <section class="slide">
+    <h2><span class="n">6</span>保險為什麼是核心</h2>
+    <ul>
+      <li>預留稅源 —「繳稅才是節稅」</li>
+      <li>指定受益人 — 保戶掌握主控權</li>
+      <li>資產放大 — 高槓桿撬動身故給付</li>
+      <li>專款專用 — 快速取得現金</li>
+    </ul>
+    <p class="note">免遺產稅要件：要保人＝被保險人，且指定受益人。</p>
+  </section>
+
+  <section class="slide warn">
+    <h2><span class="n">7</span>避開實質課稅「八大樣態」</h2>
+    <p class="mn">高齡 · 鉅額 · 密集 · 短期 · 重病 · 躉繳 · 舉債 · 保額≤保費</p>
+    <p class="big" style="margin-top:20px">口訣：<span class="hl">「高鉅密短、重躉舉平」</span></p>
+    <p class="note">越多樣態越可能被課稅 → 及早、健康、合理規劃。</p>
+  </section>
+
+  <section class="slide">
+    <h2><span class="n">8</span>面談五步 & 收尾</h2>
+    <ul>
+      <li>① 開話題：稅與分配想過了嗎？</li>
+      <li>② 找痛點：現金夠繳稅嗎？</li>
+      <li>③ 給觀念：合法規劃、預留稅源</li>
+      <li>④ 提方案：保險＋贈與＋遺囑</li>
+      <li>⑤ 收尾：趁健康趁早，選擇最多、成本最低</li>
+    </ul>
+    <p class="note">合規紅線：不得保證免稅、不得誇大；以主管機關規定為準。</p>
+  </section>
+
+</div>
+
+<div class="progress" id="prog"></div>
+<div class="pageno" id="pageno"></div>
+<div class="ctrl"><button onclick="go(-1)">‹</button><button onclick="go(1)">›</button></div>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')];let i=0;
+function show(n){slides[i].classList.remove('active');i=(n+slides.length)%slides.length;slides[i].classList.add('active');
+  document.getElementById('prog').style.width=((i+1)/slides.length*100)+'%';
+  document.getElementById('pageno').textContent=(i+1)+' / '+slides.length;}
+function go(d){show(i+d)}
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')go(1);
+  if(e.key==='ArrowLeft'||e.key==='PageUp')go(-1);
+  if(e.key==='f')document.documentElement.requestFullscreen();});
+document.getElementById('deck').addEventListener('click',e=>{if(!e.target.closest('.ctrl'))go(1)});
+show(0);
+</script>
+</body>
+</html>
